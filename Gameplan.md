@@ -1,0 +1,1 @@
+This is a checklist for how to get started with research on the ACCEPT project.
