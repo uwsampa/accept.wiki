@@ -58,6 +58,6 @@ Specifically:
 - The programmer provides multiple implementations of a function. We choose which to call.
 - Standard-library replacement. We include a library of relaxed implementations of functions in the STL. They can be used used when their arguments are approximate. We choose whether to call the original or the relaxed version.
 
-## Maybe: run on the WISP
+## Run on the WISP
 
 It would be awesome if we could run the MSP-430 benchmark on real hardware.
