@@ -1,6 +1,6 @@
 ### Big Additions
 
-- [ ] Intro rework. See [the other to-do page](ASPLOS_To_Do). @sampsyo @luisceze
+- [ ] Intro rework. See [the other to-do page](ASPLOS-To-Do). @sampsyo @luisceze
   - [ ] Ensure we sell ACCEPT's advantages over manual transformation (from PLDI reviews). Probably mention relative broadness of our "deployment" (i.e., undergrads have successfully used this). @sampsyo
 - [ ] Region selection in Section 4.2. @andreolb 
 - [ ] Neural network "optimization" description in 4.3. @andreolb @tmoreau89 
