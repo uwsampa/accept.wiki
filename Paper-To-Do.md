@@ -6,6 +6,7 @@
 - [ ] Neural network "optimization" description in 4.3. @andreolb @tmoreau89 
 - [ ] NPU implementation details in 6.2. @tmoreau89 
 - [ ] Annotation section should emphasize that escape hatches are unsound and intentionally so (something that made PLDI reviewers angry). This is a practical system dealing with imperfect realities. Maybe also place more emphasis training/testing divide to build confidence in results. @sampsyo
+- [ ] Perspectives from undergrads in eval.
 
 ### Details
 
