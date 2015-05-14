@@ -4,7 +4,7 @@ Here's a very manual way of running the error injection in ACCEPT applications.
 
 2. Error injection requires a `liberror.cpp` to define the error model. We'll use the `accept-apps/perfect/sar/kernels/bp` application as an example, since it has one checked into the repo already.
 
-3. Go to the application directory and type `make build`. This will produce an `accept_config.txt` (but you don't need to meddle with that).
+3. Go to the application directory and type `make build_orig`. This will produce an `accept_config.txt` (but you don't need to meddle with that).
 
 4. (You can optionally write `make run_orig` to see the output without error injection.)
 
